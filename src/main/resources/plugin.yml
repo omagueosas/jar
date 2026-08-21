@@ -1,0 +1,19 @@
+name: GuestMode
+author: OpenAI
+version: 1.0.0
+main: ru.server.guestmode.GuestModePlugin
+api-version: '26.2'
+depend: [AuthMe]
+softdepend: [LuckPerms]
+commands:
+  guestmode:
+    description: GuestMode administration
+    usage: /guestmode <promote|demote|status|reload> [player]
+    permission: guestmode.admin
+permissions:
+  guestmode.admin:
+    description: Manage GuestMode
+    default: op
+  guestmode.bypass:
+    description: Never put this player into guest mode
+    default: false

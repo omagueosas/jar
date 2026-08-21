@@ -1,0 +1,21 @@
+guest-group: guest
+player-group: default
+guest-gamemode: ADVENTURE
+player-gamemode: SURVIVAL
+# Players with this permission are never changed by GuestMode.
+bypass-permission: guestmode.bypass
+# OPs are also bypassed by default.
+op-bypass: true
+# Guest restrictions after AuthMe registration/login.
+block-chat: true
+block-commands: true
+allowed-guest-commands:
+  - /login
+  - /l
+  - /logout
+  - /register
+  - /reg
+  - /email
+  - /captcha
+  - /2fa
+  - /totp
